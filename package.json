@@ -4,6 +4,24 @@
   "description": "Learning evidence that climbs from self-practice to AI feedback, peer review and mentor verification, where AI never verifies and nobody verifies their own work.",
   "private": true,
   "license": "MIT",
+  "author": "Thanh Dao Pty Ltd",
+  "homepage": "https://github.com/THANH-DAO-PTY-LTD/BIXSO-Academy-OS#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/THANH-DAO-PTY-LTD/BIXSO-Academy-OS.git"
+  },
+  "bugs": {
+    "url": "https://github.com/THANH-DAO-PTY-LTD/BIXSO-Academy-OS/issues"
+  },
+  "keywords": [
+    "bixso",
+    "bixso-os",
+    "local-first",
+    "open-source",
+    "education",
+    "learning-evidence",
+    "assessment"
+  ],
   "type": "module",
   "main": "src/evidence.js",
   "bin": {
