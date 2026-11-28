@@ -12,6 +12,11 @@ Run a course where AI can give feedback but only people can say a learner has me
 
 The software is provided under the MIT license. Nothing in that license or in this repository excludes, restricts or modifies any right or remedy you have under the Australian Consumer Law, or any other law, that cannot lawfully be excluded.
 
+## Who it's for
+
+- **Builders:** developers of learning platforms, bootcamps or assessment tools can use the evidence levels, rubric checks and enrolment rules, including the guarantee that AI never verifies.
+- **Mentors and trainers:** tell us how you decide that someone has met the standard.
+
 ## Try it
 
 Use Node.js 22 or later. There are no dependencies to install.
