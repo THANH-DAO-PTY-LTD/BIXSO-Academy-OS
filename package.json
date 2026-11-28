@@ -1,0 +1,19 @@
+{
+  "name": "bixso-academy-os",
+  "version": "0.1.0",
+  "description": "Learning evidence that climbs from self-practice to AI feedback, peer review and mentor verification, where AI never verifies and nobody verifies their own work.",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "main": "src/evidence.js",
+  "bin": {
+    "academyos": "bin/academyos.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node examples/first-course.js"
+  }
+}
