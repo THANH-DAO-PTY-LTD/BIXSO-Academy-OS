@@ -1,6 +1,6 @@
 {
   "name": "bixso-academy-os",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Learning evidence that climbs from self-practice to AI feedback, peer review and mentor verification, where AI never verifies and nobody verifies their own work.",
   "private": true,
   "license": "MIT",
