@@ -17,6 +17,14 @@ The software is provided under the MIT license. Nothing in that license or in th
 - **Builders:** developers of learning platforms, bootcamps or assessment tools can use the evidence levels, rubric checks and enrolment rules, including the guarantee that AI never verifies.
 - **Mentors and trainers:** tell us how you decide that someone has met the standard.
 
+<!-- bixso-os-origin:start -->
+## Where this comes from
+
+These rules come from **[BIXSO Academy](https://bixso-academy.web.app)**, a learning platform with mentors and practice that BIXSO builds and runs. This repository is the open concept and a lite reference implementation of its rules: plain functions, local files and no accounts. The product adds what a real service needs, such as accounts, hosting and support, and it is still being built.
+
+Ideas and changes made here are reviewed for BIXSO Academy as well. See this project's [roadmap](docs/ROADMAP.md) and [how BIXSO OS is run](https://github.com/THANH-DAO-PTY-LTD/.github/blob/main/GOVERNANCE.md).
+<!-- bixso-os-origin:end -->
+
 ## Try it
 
 Use Node.js 22 or later. There are no dependencies to install.
