@@ -1,5 +1,7 @@
 # BIXSO Academy OS
 
+![BIXSO Academy OS: real demo output of BIXSO Academy OS with fictional data](docs/media/bixso-academy-os.png)
+
 Run a course where AI can give feedback but only people can say a learner has met the standard. It is for mentors, small training providers and study groups who want learning records that hold up when someone asks how a result was decided.
 
 - **Four levels of evidence.** Work starts as self-practice, can gain AI feedback and a peer review, and is verified only by the mentor or an admin. AI feedback never sets an outcome, and a peer review never counts as achieved.
